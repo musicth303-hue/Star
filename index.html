@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Starforge Vanguard — v2.2</title>
+<meta name="theme-color" content="#050811">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png" type="image/png">
 <style>
   :root {
     --bg: #050811;
@@ -4445,5 +4448,6 @@
   window.addEventListener('load', () => { resizeCanvas(); updateHud(); updateQuestBadge(); updateTalentBadge(); if (rafId) cancelAnimationFrame(rafId); lastFrame = performance.now(); rafId = requestAnimationFrame(loop); });
 })();
 </script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});</script>
 </body>
 </html>
